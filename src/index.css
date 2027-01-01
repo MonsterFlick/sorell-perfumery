@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, sans-serif;
+  --font-mono: "DM Mono", monospace;
+}
+html { font-family: var(--font-sans); background: #FDE6DB; color: #2D0807; }
+body { overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.reveal-mask { overflow: hidden; display: block; padding-bottom: 0.12em; margin-bottom: -0.12em; }
+@media (prefers-reduced-motion: reduce) { .s-reveal, .s-card, .s-hero-line { opacity: 1 !important; transform: none !important; } }
