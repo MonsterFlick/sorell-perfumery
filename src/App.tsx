@@ -1,4 +1,4 @@
-﻿import { useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import Lenis from 'lenis';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -144,7 +144,7 @@ export function App() {
         <div className="relative z-10 mx-auto w-full max-w-[1340px] px-6 py-28">
           <div className="max-w-xl">
             <p className="s-hero-fade font-mono text-[10px] uppercase tracking-[0.2em] text-[#FDE6DB]/75 mb-5">
-              Hand-Poured in Grasse Â· 30% Extrait
+              Hand-Poured in Grasse · 30% Extrait
             </p>
             <h1 className="font-serif text-[clamp(3.3rem,6.8vw,5.7rem)] leading-[0.95] tracking-[-0.02em]">
               <span className="reveal-mask">
@@ -222,8 +222,8 @@ export function App() {
                   ))}
                 </div>
                 <div className="flex justify-between font-mono text-[9px] uppercase text-[#FDE6DB]/50">
-                  <span>Top Â· Bergamot</span>
-                  <span>Base Â· Cedar</span>
+                  <span>Top · Bergamot</span>
+                  <span>Base · Cedar</span>
                 </div>
               </div>
               <h3 className="mt-5 font-serif text-2xl text-[#2D0807]">Botanical Accord Curves</h3>
@@ -304,7 +304,7 @@ export function App() {
               <span>Crafted by sowebuild.in</span>
             </a>
             <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#FDE6DB]/55">
-              Â© 2027 Sorell Maison Â· Grasse &amp; Paris
+              © 2027 Sorell Maison · Grasse &amp; Paris
             </p>
           </div>
         </div>
