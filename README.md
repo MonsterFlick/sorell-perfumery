@@ -1,34 +1,47 @@
-# Sorell Maison — Botanical Extrait Perfumery
+﻿# Sorell Maison — Botanical Extrait Perfumery
 
-A warm crimson-and-blush editorial showcase for **Sorell Maison**, a fictional Grasse × Paris botanical perfumery crafting small-batch extraits and ceramic diffusers.
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-111111?style=for-the-badge)](https://monsterflick.github.io/sorell-perfumery/)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge)](https://gsap.com)
 
-## Preview
+Warm crimson-and-blush perfumery showcase with classical sculpture art direction, accord spectrum bars, cold maceration tracker, and seasonal harvest calendar.
+
+> Crafted with care by **[SoWeBuild](https://sowebuild.in)** (sowebuild.in).
+
+## Live Preview
+**[Open Live Site →](https://monsterflick.github.io/sorell-perfumery/)**
+
+## Screenshots
 
 ### Desktop Hero
-![Sorell Desktop Hero](./docs/desktop-hero.png)
+![Desktop Hero](./docs/desktop-hero.png)
 
 ### Full Page Scroll
-![Sorell Full Page](./docs/desktop-full.png)
+![Full Page](./docs/desktop-full.png)
 
-### Mobile View
-![Sorell Mobile Preview](./docs/mobile-preview.png)
-
-## Features
-- **Crimson-to-Vermilion Sculpture Hero:** Dramatic classical sculpture art direction with `Instrument Serif` masked headline reveals and scroll parallax.
-- **Botanical Fragrance Architecture Cards:** Three dark-maroon specimen cards showcasing accord spectrum bars, cold maceration progress, and seasonal harvest schedules.
-- **Lenis + GSAP ScrollTrigger:** Smooth inertia scrolling respecting `prefers-reduced-motion`.
-- **GitHub Pages Ready:** Includes `.github/workflows/deploy.yml`.
+### Mobile Preview
+![Mobile Preview](./docs/mobile-preview.png)
 
 ## Local Development
 
-```bash
+`ash
 npm install
 npm run dev
-```
+`
 
 ## Production Build
 
-```bash
+`ash
 npm run build
 npm run preview
-```
+`
+
+---
+
+<p align="center">
+  <img src="./public/brand/sowebuild-symbol.svg" alt="SoWeBuild" width="22" height="22" />
+  <br />
+  <strong>Crafted by <a href="https://sowebuild.in">sowebuild.in</a></strong>
+</p>
